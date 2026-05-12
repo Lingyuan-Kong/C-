@@ -16,16 +16,195 @@
 			);
 			runOnlyForDeploymentPostprocessing = 1;
 		};
+		00B39AAE2FB3315600AB89CD /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = /usr/share/man/man1/;
+			dstSubfolderSpec = 0;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 1;
+		};
+		00B39ABE2FB3333500AB89CD /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = /usr/share/man/man1/;
+			dstSubfolderSpec = 0;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 1;
+		};
+		00B39ACD2FB3337700AB89CD /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = /usr/share/man/man1/;
+			dstSubfolderSpec = 0;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 1;
+		};
+		00B39ADC2FB3344C00AB89CD /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = /usr/share/man/man1/;
+			dstSubfolderSpec = 0;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 1;
+		};
+		00B39AEB2FB3349300AB89CD /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = /usr/share/man/man1/;
+			dstSubfolderSpec = 0;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 1;
+		};
+		00B39AFA2FB334C300AB89CD /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = /usr/share/man/man1/;
+			dstSubfolderSpec = 0;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 1;
+		};
+		00B39B092FB3350200AB89CD /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = /usr/share/man/man1/;
+			dstSubfolderSpec = 0;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 1;
+		};
+		00B39B182FB3353B00AB89CD /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = /usr/share/man/man1/;
+			dstSubfolderSpec = 0;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 1;
+		};
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
 		00B39A962FB32E7A00AB89CD /* C++编程题目 */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = "C++编程题目"; sourceTree = BUILT_PRODUCTS_DIR; };
+		00B39AB02FB3315600AB89CD /* 浮点数取整 */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = "浮点数取整"; sourceTree = BUILT_PRODUCTS_DIR; };
+		00B39AC02FB3333500AB89CD /* 计算两个数的最大公约数 */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = "计算两个数的最大公约数"; sourceTree = BUILT_PRODUCTS_DIR; };
+		00B39ACF2FB3337700AB89CD /* 冒泡排序 */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = "冒泡排序"; sourceTree = BUILT_PRODUCTS_DIR; };
+		00B39ADE2FB3344C00AB89CD /* 判断一个数是否为质数 */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = "判断一个数是否为质数"; sourceTree = BUILT_PRODUCTS_DIR; };
+		00B39AED2FB3349300AB89CD /* 求斐波那契数列的通项公式 */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = "求斐波那契数列的通项公式"; sourceTree = BUILT_PRODUCTS_DIR; };
+		00B39AFC2FB334C300AB89CD /* 输出正整数n各位数字反转后的结果 */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = "输出正整数n各位数字反转后的结果"; sourceTree = BUILT_PRODUCTS_DIR; };
+		00B39B0B2FB3350200AB89CD /* 随机产生属于区间[1,100]内的整数 */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = "随机产生属于区间[1,100]内的整数"; sourceTree = BUILT_PRODUCTS_DIR; };
+		00B39B1A2FB3353B00AB89CD /* 统计字符串中字符出现次数 */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = "统计字符串中字符出现次数"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		00B39ABA2FB3316E00AB89CD /* Exceptions for "重庆大学2025研考复试真题" folder in "C++编程题目" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				"浮点数取整/main.cpp",
+				"计算两个数的最大公约数/main.cpp",
+				"冒泡排序/main.cpp",
+				"判断一个数是否为质数/main.cpp",
+				"求斐波那契数列的通项公式/main.cpp",
+				"输出正整数n各位数字反转后的结果/main.cpp",
+				"随机产生属于区间[1,100]内的整数/main.cpp",
+				"统计字符串中字符出现次数/main.cpp",
+			);
+			target = 00B39A952FB32E7A00AB89CD /* C++编程题目 */;
+		};
+		00B39ABB2FB3316E00AB89CD /* Exceptions for "重庆大学2025研考复试真题" folder in "浮点数取整" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				"浮点数取整/main.cpp",
+			);
+			target = 00B39AAF2FB3315600AB89CD /* 浮点数取整 */;
+		};
+		00B39ACA2FB3333900AB89CD /* Exceptions for "重庆大学2025研考复试真题" folder in "计算两个数的最大公约数" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				"计算两个数的最大公约数/main.cpp",
+			);
+			target = 00B39ABF2FB3333500AB89CD /* 计算两个数的最大公约数 */;
+		};
+		00B39AD92FB3337A00AB89CD /* Exceptions for "重庆大学2025研考复试真题" folder in "冒泡排序" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				"冒泡排序/main.cpp",
+			);
+			target = 00B39ACE2FB3337700AB89CD /* 冒泡排序 */;
+		};
+		00B39AE82FB3344F00AB89CD /* Exceptions for "重庆大学2025研考复试真题" folder in "判断一个数是否为质数" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				"判断一个数是否为质数/main.cpp",
+			);
+			target = 00B39ADD2FB3344C00AB89CD /* 判断一个数是否为质数 */;
+		};
+		00B39AF72FB3349600AB89CD /* Exceptions for "重庆大学2025研考复试真题" folder in "求斐波那契数列的通项公式" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				"求斐波那契数列的通项公式/main.cpp",
+			);
+			target = 00B39AEC2FB3349300AB89CD /* 求斐波那契数列的通项公式 */;
+		};
+		00B39B062FB334C800AB89CD /* Exceptions for "重庆大学2025研考复试真题" folder in "输出正整数n各位数字反转后的结果" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				"输出正整数n各位数字反转后的结果/main.cpp",
+			);
+			target = 00B39AFB2FB334C300AB89CD /* 输出正整数n各位数字反转后的结果 */;
+		};
+		00B39B152FB3350800AB89CD /* Exceptions for "重庆大学2025研考复试真题" folder in "随机产生属于区间[1,100]内的整数" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				"随机产生属于区间[1,100]内的整数/main.cpp",
+			);
+			target = 00B39B0A2FB3350200AB89CD /* 随机产生属于区间[1,100]内的整数 */;
+		};
+		00B39B242FB3353F00AB89CD /* Exceptions for "重庆大学2025研考复试真题" folder in "统计字符串中字符出现次数" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				"统计字符串中字符出现次数/main.cpp",
+			);
+			target = 00B39B192FB3353B00AB89CD /* 统计字符串中字符出现次数 */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		00B39A982FB32E7A00AB89CD /* C++编程题目 */ = {
+		00B39A982FB32E7A00AB89CD /* Xcode默认程序 */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = "C++编程题目";
+			path = "Xcode默认程序";
+			sourceTree = "<group>";
+		};
+		00B39AA02FB32ED500AB89CD /* C++程序设计课本例题 */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "C++程序设计课本例题";
+			sourceTree = "<group>";
+		};
+		00B39AA32FB32F9C00AB89CD /* 重庆大学877真题 */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "重庆大学877真题";
+			sourceTree = "<group>";
+		};
+		00B39AA42FB32FAD00AB89CD /* 重庆大学2025研考复试真题 */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				00B39ABA2FB3316E00AB89CD /* Exceptions for "重庆大学2025研考复试真题" folder in "C++编程题目" target */,
+				00B39ABB2FB3316E00AB89CD /* Exceptions for "重庆大学2025研考复试真题" folder in "浮点数取整" target */,
+				00B39ACA2FB3333900AB89CD /* Exceptions for "重庆大学2025研考复试真题" folder in "计算两个数的最大公约数" target */,
+				00B39AD92FB3337A00AB89CD /* Exceptions for "重庆大学2025研考复试真题" folder in "冒泡排序" target */,
+				00B39AE82FB3344F00AB89CD /* Exceptions for "重庆大学2025研考复试真题" folder in "判断一个数是否为质数" target */,
+				00B39AF72FB3349600AB89CD /* Exceptions for "重庆大学2025研考复试真题" folder in "求斐波那契数列的通项公式" target */,
+				00B39B062FB334C800AB89CD /* Exceptions for "重庆大学2025研考复试真题" folder in "输出正整数n各位数字反转后的结果" target */,
+				00B39B152FB3350800AB89CD /* Exceptions for "重庆大学2025研考复试真题" folder in "随机产生属于区间[1,100]内的整数" target */,
+				00B39B242FB3353F00AB89CD /* Exceptions for "重庆大学2025研考复试真题" folder in "统计字符串中字符出现次数" target */,
+			);
+			path = "重庆大学2025研考复试真题";
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -38,13 +217,72 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		00B39AAD2FB3315600AB89CD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00B39ABD2FB3333500AB89CD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00B39ACC2FB3337700AB89CD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00B39ADB2FB3344C00AB89CD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00B39AEA2FB3349300AB89CD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00B39AF92FB334C300AB89CD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00B39B082FB3350200AB89CD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00B39B172FB3353B00AB89CD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
 		00B39A8D2FB32E7A00AB89CD = {
 			isa = PBXGroup;
 			children = (
-				00B39A982FB32E7A00AB89CD /* C++编程题目 */,
+				00B39AA42FB32FAD00AB89CD /* 重庆大学2025研考复试真题 */,
+				00B39AA32FB32F9C00AB89CD /* 重庆大学877真题 */,
+				00B39AA02FB32ED500AB89CD /* C++程序设计课本例题 */,
+				00B39A982FB32E7A00AB89CD /* Xcode默认程序 */,
 				00B39A972FB32E7A00AB89CD /* Products */,
 			);
 			sourceTree = "<group>";
@@ -53,6 +291,14 @@
 			isa = PBXGroup;
 			children = (
 				00B39A962FB32E7A00AB89CD /* C++编程题目 */,
+				00B39AB02FB3315600AB89CD /* 浮点数取整 */,
+				00B39AC02FB3333500AB89CD /* 计算两个数的最大公约数 */,
+				00B39ACF2FB3337700AB89CD /* 冒泡排序 */,
+				00B39ADE2FB3344C00AB89CD /* 判断一个数是否为质数 */,
+				00B39AED2FB3349300AB89CD /* 求斐波那契数列的通项公式 */,
+				00B39AFC2FB334C300AB89CD /* 输出正整数n各位数字反转后的结果 */,
+				00B39B0B2FB3350200AB89CD /* 随机产生属于区间[1,100]内的整数 */,
+				00B39B1A2FB3353B00AB89CD /* 统计字符串中字符出现次数 */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -73,13 +319,168 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				00B39A982FB32E7A00AB89CD /* C++编程题目 */,
+				00B39A982FB32E7A00AB89CD /* Xcode默认程序 */,
+				00B39AA02FB32ED500AB89CD /* C++程序设计课本例题 */,
+				00B39AA32FB32F9C00AB89CD /* 重庆大学877真题 */,
+				00B39AA42FB32FAD00AB89CD /* 重庆大学2025研考复试真题 */,
 			);
 			name = "C++编程题目";
 			packageProductDependencies = (
 			);
 			productName = "C++编程题目";
 			productReference = 00B39A962FB32E7A00AB89CD /* C++编程题目 */;
+			productType = "com.apple.product-type.tool";
+		};
+		00B39AAF2FB3315600AB89CD /* 浮点数取整 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 00B39AB42FB3315600AB89CD /* Build configuration list for PBXNativeTarget "浮点数取整" */;
+			buildPhases = (
+				00B39AAC2FB3315600AB89CD /* Sources */,
+				00B39AAD2FB3315600AB89CD /* Frameworks */,
+				00B39AAE2FB3315600AB89CD /* CopyFiles */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "浮点数取整";
+			packageProductDependencies = (
+			);
+			productName = "浮点数取整";
+			productReference = 00B39AB02FB3315600AB89CD /* 浮点数取整 */;
+			productType = "com.apple.product-type.tool";
+		};
+		00B39ABF2FB3333500AB89CD /* 计算两个数的最大公约数 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 00B39AC42FB3333500AB89CD /* Build configuration list for PBXNativeTarget "计算两个数的最大公约数" */;
+			buildPhases = (
+				00B39ABC2FB3333500AB89CD /* Sources */,
+				00B39ABD2FB3333500AB89CD /* Frameworks */,
+				00B39ABE2FB3333500AB89CD /* CopyFiles */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "计算两个数的最大公约数";
+			packageProductDependencies = (
+			);
+			productName = "计算两个数的最大公约数";
+			productReference = 00B39AC02FB3333500AB89CD /* 计算两个数的最大公约数 */;
+			productType = "com.apple.product-type.tool";
+		};
+		00B39ACE2FB3337700AB89CD /* 冒泡排序 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 00B39AD32FB3337700AB89CD /* Build configuration list for PBXNativeTarget "冒泡排序" */;
+			buildPhases = (
+				00B39ACB2FB3337700AB89CD /* Sources */,
+				00B39ACC2FB3337700AB89CD /* Frameworks */,
+				00B39ACD2FB3337700AB89CD /* CopyFiles */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "冒泡排序";
+			packageProductDependencies = (
+			);
+			productName = "冒泡排序";
+			productReference = 00B39ACF2FB3337700AB89CD /* 冒泡排序 */;
+			productType = "com.apple.product-type.tool";
+		};
+		00B39ADD2FB3344C00AB89CD /* 判断一个数是否为质数 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 00B39AE22FB3344C00AB89CD /* Build configuration list for PBXNativeTarget "判断一个数是否为质数" */;
+			buildPhases = (
+				00B39ADA2FB3344C00AB89CD /* Sources */,
+				00B39ADB2FB3344C00AB89CD /* Frameworks */,
+				00B39ADC2FB3344C00AB89CD /* CopyFiles */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "判断一个数是否为质数";
+			packageProductDependencies = (
+			);
+			productName = "判断一个数是否为质数";
+			productReference = 00B39ADE2FB3344C00AB89CD /* 判断一个数是否为质数 */;
+			productType = "com.apple.product-type.tool";
+		};
+		00B39AEC2FB3349300AB89CD /* 求斐波那契数列的通项公式 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 00B39AF12FB3349300AB89CD /* Build configuration list for PBXNativeTarget "求斐波那契数列的通项公式" */;
+			buildPhases = (
+				00B39AE92FB3349300AB89CD /* Sources */,
+				00B39AEA2FB3349300AB89CD /* Frameworks */,
+				00B39AEB2FB3349300AB89CD /* CopyFiles */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "求斐波那契数列的通项公式";
+			packageProductDependencies = (
+			);
+			productName = "求斐波那契数列的通项公式";
+			productReference = 00B39AED2FB3349300AB89CD /* 求斐波那契数列的通项公式 */;
+			productType = "com.apple.product-type.tool";
+		};
+		00B39AFB2FB334C300AB89CD /* 输出正整数n各位数字反转后的结果 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 00B39B002FB334C300AB89CD /* Build configuration list for PBXNativeTarget "输出正整数n各位数字反转后的结果" */;
+			buildPhases = (
+				00B39AF82FB334C300AB89CD /* Sources */,
+				00B39AF92FB334C300AB89CD /* Frameworks */,
+				00B39AFA2FB334C300AB89CD /* CopyFiles */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "输出正整数n各位数字反转后的结果";
+			packageProductDependencies = (
+			);
+			productName = "输出正整数n各位数字反转后的结果";
+			productReference = 00B39AFC2FB334C300AB89CD /* 输出正整数n各位数字反转后的结果 */;
+			productType = "com.apple.product-type.tool";
+		};
+		00B39B0A2FB3350200AB89CD /* 随机产生属于区间[1,100]内的整数 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 00B39B0F2FB3350200AB89CD /* Build configuration list for PBXNativeTarget "随机产生属于区间[1,100]内的整数" */;
+			buildPhases = (
+				00B39B072FB3350200AB89CD /* Sources */,
+				00B39B082FB3350200AB89CD /* Frameworks */,
+				00B39B092FB3350200AB89CD /* CopyFiles */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "随机产生属于区间[1,100]内的整数";
+			packageProductDependencies = (
+			);
+			productName = "随机产生属于区间[1,100]内的整数";
+			productReference = 00B39B0B2FB3350200AB89CD /* 随机产生属于区间[1,100]内的整数 */;
+			productType = "com.apple.product-type.tool";
+		};
+		00B39B192FB3353B00AB89CD /* 统计字符串中字符出现次数 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 00B39B1E2FB3353B00AB89CD /* Build configuration list for PBXNativeTarget "统计字符串中字符出现次数" */;
+			buildPhases = (
+				00B39B162FB3353B00AB89CD /* Sources */,
+				00B39B172FB3353B00AB89CD /* Frameworks */,
+				00B39B182FB3353B00AB89CD /* CopyFiles */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "统计字符串中字符出现次数";
+			packageProductDependencies = (
+			);
+			productName = "统计字符串中字符出现次数";
+			productReference = 00B39B1A2FB3353B00AB89CD /* 统计字符串中字符出现次数 */;
 			productType = "com.apple.product-type.tool";
 		};
 /* End PBXNativeTarget section */
@@ -92,6 +493,30 @@
 				LastUpgradeCheck = 1600;
 				TargetAttributes = {
 					00B39A952FB32E7A00AB89CD = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					00B39AAF2FB3315600AB89CD = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					00B39ABF2FB3333500AB89CD = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					00B39ACE2FB3337700AB89CD = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					00B39ADD2FB3344C00AB89CD = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					00B39AEC2FB3349300AB89CD = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					00B39AFB2FB334C300AB89CD = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					00B39B0A2FB3350200AB89CD = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					00B39B192FB3353B00AB89CD = {
 						CreatedOnToolsVersion = 16.0;
 					};
 				};
@@ -111,12 +536,76 @@
 			projectRoot = "";
 			targets = (
 				00B39A952FB32E7A00AB89CD /* C++编程题目 */,
+				00B39AAF2FB3315600AB89CD /* 浮点数取整 */,
+				00B39ABF2FB3333500AB89CD /* 计算两个数的最大公约数 */,
+				00B39ACE2FB3337700AB89CD /* 冒泡排序 */,
+				00B39ADD2FB3344C00AB89CD /* 判断一个数是否为质数 */,
+				00B39AEC2FB3349300AB89CD /* 求斐波那契数列的通项公式 */,
+				00B39AFB2FB334C300AB89CD /* 输出正整数n各位数字反转后的结果 */,
+				00B39B0A2FB3350200AB89CD /* 随机产生属于区间[1,100]内的整数 */,
+				00B39B192FB3353B00AB89CD /* 统计字符串中字符出现次数 */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXSourcesBuildPhase section */
 		00B39A922FB32E7A00AB89CD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00B39AAC2FB3315600AB89CD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00B39ABC2FB3333500AB89CD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00B39ACB2FB3337700AB89CD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00B39ADA2FB3344C00AB89CD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00B39AE92FB3349300AB89CD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00B39AF82FB334C300AB89CD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00B39B072FB3350200AB89CD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00B39B162FB3353B00AB89CD /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -257,6 +746,134 @@
 			};
 			name = Release;
 		};
+		00B39AB52FB3315600AB89CD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		00B39AB62FB3315600AB89CD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+		00B39AC52FB3333500AB89CD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		00B39AC62FB3333500AB89CD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+		00B39AD42FB3337700AB89CD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		00B39AD52FB3337700AB89CD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+		00B39AE32FB3344C00AB89CD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		00B39AE42FB3344C00AB89CD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+		00B39AF22FB3349300AB89CD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		00B39AF32FB3349300AB89CD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+		00B39B012FB334C300AB89CD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		00B39B022FB334C300AB89CD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+		00B39B102FB3350200AB89CD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		00B39B112FB3350200AB89CD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+		00B39B1F2FB3353B00AB89CD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		00B39B202FB3353B00AB89CD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -274,6 +891,78 @@
 			buildConfigurations = (
 				00B39A9E2FB32E7A00AB89CD /* Debug */,
 				00B39A9F2FB32E7A00AB89CD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		00B39AB42FB3315600AB89CD /* Build configuration list for PBXNativeTarget "浮点数取整" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00B39AB52FB3315600AB89CD /* Debug */,
+				00B39AB62FB3315600AB89CD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		00B39AC42FB3333500AB89CD /* Build configuration list for PBXNativeTarget "计算两个数的最大公约数" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00B39AC52FB3333500AB89CD /* Debug */,
+				00B39AC62FB3333500AB89CD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		00B39AD32FB3337700AB89CD /* Build configuration list for PBXNativeTarget "冒泡排序" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00B39AD42FB3337700AB89CD /* Debug */,
+				00B39AD52FB3337700AB89CD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		00B39AE22FB3344C00AB89CD /* Build configuration list for PBXNativeTarget "判断一个数是否为质数" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00B39AE32FB3344C00AB89CD /* Debug */,
+				00B39AE42FB3344C00AB89CD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		00B39AF12FB3349300AB89CD /* Build configuration list for PBXNativeTarget "求斐波那契数列的通项公式" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00B39AF22FB3349300AB89CD /* Debug */,
+				00B39AF32FB3349300AB89CD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		00B39B002FB334C300AB89CD /* Build configuration list for PBXNativeTarget "输出正整数n各位数字反转后的结果" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00B39B012FB334C300AB89CD /* Debug */,
+				00B39B022FB334C300AB89CD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		00B39B0F2FB3350200AB89CD /* Build configuration list for PBXNativeTarget "随机产生属于区间[1,100]内的整数" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00B39B102FB3350200AB89CD /* Debug */,
+				00B39B112FB3350200AB89CD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		00B39B1E2FB3353B00AB89CD /* Build configuration list for PBXNativeTarget "统计字符串中字符出现次数" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00B39B1F2FB3353B00AB89CD /* Debug */,
+				00B39B202FB3353B00AB89CD /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
